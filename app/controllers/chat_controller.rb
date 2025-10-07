@@ -1,5 +1,5 @@
 class ChatController < ApplicationController
-  before_action :require_user
+  before_action :require_user, except: [:create]
   
   def index
     @message = Message.new
